@@ -1,6 +1,6 @@
 cask "notelume" do
-  version "1.0.4"
-  sha256 "3e2d5b5e8f5175e836d799805d2bc8eef3f45b2f4257856d280951486767e628"
+  version "1.0.5"
+  sha256 "4e890e62dea5a755f6bf8854c151f505ac9fcb0d1e72695a6613a4a85be02b60"
 
   url "https://github.com/cybasoft/notelume/releases/download/v#{version}/NoteLume-#{version}.dmg"
   name "NoteLume"
